@@ -1,4 +1,4 @@
-# # AmphiCap sequence capture probe-set and pipeline
+# AmphiCap sequence capture probe-set and pipeline
 
 Welcome to the AmphiCap GitHub repository! AmphiCap is a sequence capture probe set for all amphibians, with 28,000 markers that includes AHE markers, BUSCO markers, UCEs, and everything from FrogCap. 
 
